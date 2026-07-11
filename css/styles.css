@@ -205,6 +205,55 @@
   .person .links a:hover{color:var(--signal-2)}
   .person .links svg{width:17px;height:17px;flex:none;color:var(--concrete)}
 
+  /* ---------- CONTACT PAGE ---------- */
+  .page-hero{
+    background:radial-gradient(120% 90% at 78% 18%, #243341 0%, var(--ink) 55%);
+    color:#fff;padding:150px 0 84px;
+  }
+  .page-hero h1{
+    font-size:clamp(46px,7vw,92px);text-transform:uppercase;margin:22px 0 0;
+  }
+  .page-hero h1 .up{color:var(--signal)}
+  .page-hero-sub{
+    font-size:clamp(17px,1.5vw,20px);color:rgba(255,255,255,.8);
+    max-width:520px;margin:22px 0 32px;line-height:1.6;
+  }
+  .founders{background:var(--steel);color:#fff;overflow:hidden;position:relative}
+  .founders::after{content:"";position:absolute;left:-140px;bottom:-140px;width:440px;height:440px;
+    background:radial-gradient(circle, rgba(245,166,35,.12),transparent 70%);pointer-events:none}
+  .founder-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;position:relative;z-index:1;margin-top:6px}
+  .founder{
+    background:var(--steel-2);border:1px solid var(--line-d);padding:34px 32px;
+    display:flex;flex-direction:column;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+  }
+  .founder:hover{transform:translateY(-5px);border-color:var(--signal);box-shadow:0 24px 46px -28px rgba(0,0,0,.6)}
+  .founder-top{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+  .avatar{
+    width:60px;height:60px;flex:none;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--display);font-weight:700;font-size:24px;letter-spacing:.02em;
+    background:linear-gradient(135deg,var(--signal),var(--signal-deep));color:#1a1205;
+  }
+  .founder .role{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--signal-2)}
+  .founder .name{font-family:var(--display);font-weight:700;font-size:28px;line-height:1;margin-top:6px;text-transform:uppercase}
+  .founder .links{display:flex;flex-direction:column;gap:11px;font-size:15px;margin-bottom:24px}
+  .founder .links a{display:flex;align-items:center;gap:12px;color:rgba(255,255,255,.82);transition:color .2s}
+  .founder .links a:hover{color:var(--signal-2)}
+  .founder .links svg{width:18px;height:18px;flex:none;color:var(--concrete)}
+  .founder .btn{margin-top:auto;align-self:flex-start}
+  .contact-info{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:56px;
+    background:var(--line-l);border:1px solid var(--line-l);position:relative;z-index:1;
+  }
+  .contact-info .cell{background:var(--steel-2);padding:26px 28px}
+  .contact-info .k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--signal-2)}
+  .contact-info .v{font-size:16px;color:rgba(255,255,255,.88);margin-top:10px}
+  .contact-info .v a:hover{color:var(--signal-2)}
+  @media(max-width:760px){
+    .founder-grid{grid-template-columns:1fr}
+    .contact-info{grid-template-columns:1fr}
+  }
+
   /* ---------- FOOTER ---------- */
   footer{background:var(--ink);color:rgba(255,255,255,.6);padding:40px 0;border-top:1px solid var(--line-d)}
   .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;font-size:13.5px}

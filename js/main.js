@@ -3,10 +3,13 @@
   const onScroll = () => hdr.classList.toggle('scrolled', window.scrollY > 40);
   onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
 
-  // trigger the hero stack animation
-  requestAnimationFrame(() => {
-    setTimeout(() => document.getElementById('stack').classList.add('lift'), 200);
-  });
+  // trigger the hero stack animation (only on pages that have it)
+  const stack = document.getElementById('stack');
+  if (stack) {
+    requestAnimationFrame(() => {
+      setTimeout(() => stack.classList.add('lift'), 200);
+    });
+  }
 
   // scroll reveals
   const io = new IntersectionObserver((entries) => {
