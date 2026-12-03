@@ -283,6 +283,7 @@
   .clients-logos{display:flex;align-items:center;gap:38px;flex-wrap:wrap}
   .client{font-family:var(--display);font-weight:600;font-size:21px;letter-spacing:.02em;text-transform:uppercase;color:var(--concrete);transition:color .2s ease;white-space:nowrap}
   .client:hover{color:var(--ink)}
+  .client-wide{white-space:normal}
 
   /* ---------- RESPONSIVE ---------- */
   @media(max-width:960px){
