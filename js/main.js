@@ -16,3 +16,12 @@
     entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }});
   }, {threshold:0.14, rootMargin:'0px 0px -8% 0px'});
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // GA4: count clicks on contact links as leads (method only, no contact details sent)
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href]');
+    if (!a || typeof gtag !== 'function') return;
+    const h = a.getAttribute('href');
+    const method = h.startsWith('https://wa.me/') ? 'whatsapp' : h.startsWith('tel:') ? 'call' : h.startsWith('mailto:') ? 'email' : null;
+    if (method) gtag('event', 'generate_lead', { method });
+  });
